@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Red Hat Display', sans-serif;
+    font-size: 16px;
+    background-color: hsl(225, 100%, 94%);
+    color: hsl(223, 47%, 23%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: hsl(225, 100%, 98%);
+    width: 375px;
+    max-width: 90%;
+    border-radius: 20px;
+    box-shadow: 0 20px 25px rgba(56, 42, 225, 0.15);
+    text-align: center;
+    overflow: hidden;
+}
+
+.container img {
+    width: 100%;
+    display: block;
+}
+
+.order-summary {
+    font-weight: 900;
+    font-size: 1.5rem;
+    margin: 1.5rem 0 1rem;
+}
+
+.description {
+    color: hsl(224, 23%, 55%);
+    font-weight: 500;
+    padding: 0 2rem;
+    line-height: 1.6;
+}
+
+.plan-container {
+    background-color: hsl(225, 100%, 94%);
+    border-radius: 12px;
+    width: 85%;
+    margin: 1.5rem auto 0;
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: 48px 1fr auto;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 1px rgba(0, 0, 0, 0.03);
+}
+
+.icon-music {
+    width: 24px;
+    height: 24px;
+    margin: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: contain;
+    background-position: center;
+}
+
+.plan-info {
+    display: grid;
+    gap: 2px;
+}
+
+.plan-title {
+    font-weight: 700;
+    margin: 0;
+    gap: 4px;
+}
+
+.plan-details {
+    color: hsl(224, 23%, 55%);
+    font-size: 0.9rem;
+    margin: 16px 0px;
+}
+
+.change-link {
+    color: hsl(245, 75%, 52%);
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+    margin: 16px;
+    gap: 16px;
+}
+
+.change-link:hover {
+    opacity: 0.7;
+}
+
+.buttons-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 16px;
+    width: 85%;
+}
+
+.proceed-button-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: hsl(245, 75%, 52%);
+    color: white;
+    font-weight: 700;
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(56, 42, 225, 0.25);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.proceed-button-btn:hover {
+    background-color: hsl(245, 75%, 60%);
+}
+
+.cancel-button-btn {
+    background: none;
+    border: none;
+    margin-top: 1.5rem;
+    font-weight: 700;
+    color: hsl(224, 23%, 55%);
+    cursor: pointer;
+    transition: color 0.3s ease;
+    margin: 16px;
+}
+
+.cancel-button-btn:hover {
+    color: hsl(223, 47%, 23%);
+}
